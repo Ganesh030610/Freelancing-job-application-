@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml" fx:controller="controlers.HomeController"
+      alignment="CENTER" spacing="12" style="-fx-padding:30;">
+    <Label text="💼 Freelance Job Posting Platform" style="-fx-font-size:20; -fx-font-weight:bold;"/>
+    <Button text="Register User" onAction="#onRegister" minWidth="220"/>
+    <Button text="Post Job (Client)" onAction="#onPostJob" minWidth="220"/>
+    <Button text="View Jobs (Freelancer)" onAction="#onViewJobs" minWidth="220"/>
+    <Button text="View Applications (Client)" onAction="#onViewApplications" minWidth="220"/>
+    <Button text="Exit" onAction="#onExit" minWidth="220"/>
+</VBox>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<GridPane xmlns:fx="http://javafx.com/fxml" fx:controller="controlers.PostJobController"
+          hgap="10" vgap="10" style="-fx-padding:20;">
+    <Label text="Job Title:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+    <TextField fx:id="titleField" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+    <Label text="Description:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+    <TextArea fx:id="descField" prefRowCount="6" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+    <Label text="Posted By:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+    <TextField fx:id="postedByField" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+    <HBox spacing="10" GridPane.rowIndex="3" GridPane.columnSpan="2" alignment="CENTER">
+        <Button text="Post Job" onAction="#onPost"/>
+        <Button text="Back" onAction="#onBack"/>
+    </HBox>
+</GridPane>
